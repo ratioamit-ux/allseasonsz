@@ -1,0 +1,14 @@
+{
+  "id": "/",
+  "name": "All Seasons Holidays",
+  "short_name": "All Seasons",
+  "description": "Discover stays, road journeys and holiday experiences with All Seasons Holidays.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#102c5c",
+  "icons": [
+    { "src": "/icons/app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
