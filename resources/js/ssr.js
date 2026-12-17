@@ -1,4 +1,4 @@
-import { createServer } from '@inertiajs/vue3/server';
+import createServer from '@inertiajs/vue3/server';
 import { createInertiaApp } from '@inertiajs/vue3';
 import { renderToString } from '@vue/server-renderer';
 import { createSSRApp, h } from 'vue';
