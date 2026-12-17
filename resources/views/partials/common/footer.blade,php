@@ -1,0 +1,2 @@
+<!-- MDB -->
+<script type="text/javascript" src="{{ asset('libs/mdb/js/mdb.umd.min.js') }}"></script>
