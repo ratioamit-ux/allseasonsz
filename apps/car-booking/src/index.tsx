@@ -29,10 +29,11 @@ type BookingInput = {
   turnstileToken?: string;
 };
 
+const htmlEscapes: Record<string, string> = {
+  '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+};
 const escapeHtml = (value: string) =>
-  value.replace(/[&<>"']/g, (char) => ({
-    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
-  })[char] ?? char);
+  value.replace(/[&<>"']/g, (char) => htmlEscapes[char] ?? char);
 
 const isDate = (value: string) => {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
