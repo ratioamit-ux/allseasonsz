@@ -1,0 +1,19 @@
+name = "allseasonsz-car-booking"
+main = "src/index.tsx"
+compatibility_date = "2026-12-18"
+workers_dev = true
+
+[observability]
+enabled = true
+
+[vars]
+APP_NAME = "All Seasons Z Car Booking"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "allseasonsz-car-booking"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+# Set TURNSTILE_SITE_KEY as a Worker secret/variable after creating a Turnstile widget.
+# Set TURNSTILE_SECRET_KEY with: wrangler secret put TURNSTILE_SECRET_KEY
